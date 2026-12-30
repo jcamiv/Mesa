@@ -1,0 +1,133 @@
+:root {
+
+  /* familia tipografica */
+@font-face {
+  font-family: "Anton";
+  src: url("../fonts/Anton/Anton-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  }
+
+@font-face {
+  font-family: "Inter";
+  src: url("../fonts/Inter/Inter-VariableFont_opsz,wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+  }
+  
+   color-scheme: light dark;
+
+   /* color */
+  --color-page: #ffffff;
+  --color-text-primary: #101010;
+  --color-text-inverse: #ffffff;
+  --color-accent: #3d80d8;
+  --color-accent-hover: #e8532b;
+  --color-surface-warm: #d3d3d3;
+  --color-border-subtle: #777777;
+  --color-theme-toggle-outline: #101010;
+  --color-token-bg: #101010;
+  
+  /* Estados */
+
+  --color-primary-hover: #555;
+  --color-surface-alt-hover: #d5dcd6;
+  --color-success: #1a6b3a;
+  --color-error: #b3261e;
+
+
+   /* Tipografía */
+  --font-body: "Inter", Helvetica, sans-serif;
+  --font-display: "Anton", "Arial Narrow", sans-serif;
+
+  --text-xs: 0.75rem;
+  --font-size-caption: 0.875rem;
+  --font-size-small: 0.9rem;
+  --font-size-body: 1rem;
+  --font-size-body-large: 1.25rem;
+  --font-size-hero-copy: clamp(1.6rem, 0.9514rem + 2.0757vw, 2.56rem);
+  --font-size-section-heading: clamp(2rem, 1.1892rem + 2.5946vw, 3.2rem);
+  --font-size-display: clamp(4rem, 10.714vw - 1.143rem, 8.5rem);
+
+  --font-weight-bold: 700;
+  --font-weight-display: 400;
+
+  --line-height-body: 1.08;
+  --line-height-display: 0.92;
+  --letter-spacing-display: -0.005rem;
+
+   /* Espaciado */
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-lg: 1rem;
+  --space-xl: 1.5rem;
+  --space-2xl: 2rem;
+  --space-3xl: 3rem;
+  --space-4xl: 4rem;
+  --space-main-top:10rem;
+
+  /* Bordes button */
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-pill: 999rem;
+
+  /* Movimiento */
+  --duration-fast: 150ms;
+  --duration-medium: 300ms;
+  --ease-standard: ease-out;
+
+  --section-min-height: 100vh;
+
+   
+}
+/* Preferencias de color del sistema */
+
+@media (prefers-color-scheme: dark) {
+  :root:not(.theme--light) {
+    color-scheme: dark;
+
+    --color-page: #101010;
+    --color-text-primary: #ffffff;
+    --color-surface-warm: #272d37;
+    --color-border-subtle: #888888;
+      --color-primary-hover: #555;
+
+    --color-surface-alt-hover: #d5dcd6;
+    --color-success: #1a6b3a;
+    --color-error: #b3261e;
+    
+  }
+  
+}
+
+:root.theme--dark {
+  color-scheme: dark;
+
+  --color-page: #101010;
+  --color-text-primary: #ffffff;
+  --color-surface-warm: #272d37;
+  --color-border-subtle: #888888;
+
+    --color-primary-hover: #555;
+    --color-surface-alt-hover: #d5dcd6;
+    --color-success: #1a6b3a;
+    --color-error: #b3261e;
+
+}
+
+:root.theme--light {
+  color-scheme: light;
+
+  --color-page: #ffffff;
+  --color-text-primary: #101010;
+  --color-surface-warm: #d3d3d3;
+  --color-border-subtle: #777777;
+  --color-primary-hover: #555;
+  --color-surface-alt-hover: #d5dcd6;
+  --color-success: #1a6b3a;
+  --color-error: #b3261e;
+}
+
+ 

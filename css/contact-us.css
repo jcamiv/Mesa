@@ -1,0 +1,208 @@
+.contact-page .theme-toggle {
+  color: var(--color-text-primary);
+}
+.contact-page__main {
+ display: grid;
+  gap: var(--space-3xl);
+  padding: var(--space-2xl) var(--space-lg) var(--space-4xl);
+  max-width: 72rem; /* or e.g. 1152px / var(--container-max) */
+  margin-inline: auto;
+  margin-top: var(--space-main-top);
+}
+
+.contact-page__description,
+.contact-page__privacy p {
+  max-width: 48ch;
+  margin: 0;
+  font-size: var(--font-size-body-large);
+}
+
+
+
+.contact-form {
+  display: grid;
+  gap: var(--space-xl);
+  padding: var(--space-lg);
+  border: var(--space-xs) solid var(--color-border-subtle);
+  border-radius: var(--radius-lg);
+  background: var(--color-text-inverse);
+  color: var(--color-theme-toggle-outline);
+}
+
+.contact-form--medium {
+  grid-column: 1 / -1;
+}
+
+.contact-form__instructions,
+.contact-form__requirement,
+.contact-form__notice {
+  margin: 0;
+  font-size: var(--font-size-small);
+}
+
+.contact-form__fields {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-lg);
+}
+
+.contact-form__field,
+.contact-form__field-group {
+  display: grid;
+  gap: var(--space-sm);
+}
+
+.contact-form__field {
+  font-weight: var(--font-weight-bold);
+}
+
+.contact-form__field-group {
+  grid-column: 1 / -1;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.contact-form__field-group legend {
+  margin-bottom: var(--space-sm);
+  font-weight: var(--font-weight-bold);
+}
+
+.contact-form__field--full {
+  grid-column: 1 / -1;
+}
+
+.contact-form__optional {
+  font-weight: var(--font-weight-display);
+}
+
+.contact-form__control {
+  width: 100%;
+  padding: var(--space-sm);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-md);
+  background: var(--color-page);
+  color: var(--color-text-primary);
+  font-family: var(--font-body);
+  font-size: var(--font-size-body);
+}
+
+:root.theme--dark .contact-form__control {
+  border-color: var(--color-accent);
+  border-width: 2px;
+}
+
+:root.theme--dark .contact-form :focus-visible {
+  outline-color: var(--color-accent);
+}
+
+@media (prefers-color-scheme: dark) {
+  .contact-form__control {
+    border-color: var(--color-accent);
+    border-width: 2px;
+  }
+
+  .contact-form :focus-visible {
+    outline-color: var(--color-accent);
+  }
+
+  :root.theme--light .contact-form__control {
+    border-color: var(--color-border-subtle);
+    border-width: 1px;
+  }
+
+  :root.theme--light .contact-form :focus-visible {
+    outline-color: var(--color-text-primary);
+  }
+}
+
+.contact-form__comments {
+  min-height: var(--space-4xl);
+  resize: vertical;
+}
+
+.contact-form__date-time {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-lg);
+}
+
+.contact-form__privacy {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-sm);
+  font-weight: 400;
+}
+
+.contact-form__privacy-input {
+  flex: 0 0 auto;
+  margin: 0;
+  accent-color: var(--color-accent);
+}
+
+.contact-form__privacy a {
+  color: inherit;
+}
+
+.contact-form__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-lg);
+}
+
+.contact-form__button {
+  font-family: var(--font-body);
+  cursor: pointer;
+}
+
+.contact-form__button--primary.contact-section__button {
+  background: var(--color-accent);
+}
+
+.contact-form__button--secondary.contact-section__button {
+  background: color-mix(in srgb, var(--color-accent) 90%, var(--color-page));
+}
+
+.contact-page__privacy {
+  padding: var(--space-lg);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface-warm);
+}
+
+@media (width >= 48rem) {
+  .contact-page__header {
+    padding-inline: var(--space-2xl);
+  }
+
+  .contact-page__main {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    padding-inline: var(--space-2xl);
+  }
+
+  .contact-page__introduction,
+  .contact-page__privacy {
+    grid-column: 1 / -1;
+  }
+
+  .contact-form--medium {
+    grid-column: 3 / span 8;
+  }
+
+  .contact-form__fields {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .contact-form__date-time {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (width >= 64rem) {
+  .contact-page__header {
+    padding-inline: var(--space-2xl);
+  }
+
+  .contact-page__main {
+    padding-inline: var(--space-4xl);
+  }
+}

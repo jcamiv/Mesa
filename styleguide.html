@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html class="sg-styleguide-page" lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mesa Meal Sharing visual style guide">
+  <title>Mesa - style guide</title>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/styleguide.css">
+  <link rel="stylesheet" href="css/contact-us.css">
+  <script src="js/theme-toggle.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#top">Skip to content</a>
+  <header class="header">
+    <a class="site-stamp" href="webentrega-1.html">Mesa — Meal Sharing</a>
+    <nav class="header__nav" aria-label="Style guide navigation">
+      <ul>
+        <li><a class="site-header__link" href="#colors">Colors</a></li>
+        <li><a class="site-header__link" href="#typography">Typography</a></li>
+        <li><a class="site-header__link" href="#spacing">Spacing</a></li>
+        <li><a class="site-header__link" href="#components">Components</a></li>
+        <li><a class="site-header__link" href="#cards">Cards</a></li>
+        <li>
+          <button class="theme-toggle" type="button" role="switch" aria-checked="false" aria-label="Switch between light and dark themes">
+            <span class="theme-toggle__option"><span aria-hidden="true">☼</span> Light</span>
+            <span class="theme-toggle__indicator" aria-hidden="true"></span>
+            <span class="theme-toggle__option"><span aria-hidden="true">☾</span> Dark</span>
+          </button>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="sg-styleguide-main" id="top">
+    <section class="section-title" aria-labelledby="styleguide-title">
+      <p class="section-eyebrow ">Design system</p>
+      <h1 class="h1" id="styleguide-title">Mesa Style Guide</h1>
+      <p class="sg-styleguide-introduction">Reusable colors, typography, spacing, buttons and cards based on the Mesa design tokens.</p>
+    </section>
+
+    <section class="sg-styleguide-section" id="colors" aria-labelledby="colors-title">
+      <h2 class="h2" id="colors-title">Color palette</h2>
+      <div class="sg-color-grid">
+        <article class="sg-color-swatch">
+          <div class="sg-color-swatch__sample sg-color-swatch__sample--page"></div>
+          <div class="sg-color-swatch__details">
+            <p class="sg-color-swatch__name">Page</p>
+            <p class="sg-color-swatch__value"><span class="sg-color-swatch__value--light">#ffffff</span><span class="sg-color-swatch__value--dark">#101010</span></p>
+          </div>
+        </article>
+        <article class="sg-color-swatch">
+          <div class="sg-color-swatch__sample sg-color-swatch__sample--text-primary"></div>
+          <div class="sg-color-swatch__details">
+            <p class="sg-color-swatch__name">Primary text</p>
+            <p class="sg-color-swatch__value"><span class="sg-color-swatch__value--light">#101010</span><span class="sg-color-swatch__value--dark">#ffffff</span></p>
+          </div>
+        </article>
+        <article class="sg-color-swatch">
+          <div class="sg-color-swatch__sample sg-color-swatch__sample--text-inverse"></div>
+          <div class="sg-color-swatch__details">
+            <p class="sg-color-swatch__name">Inverse text</p>
+            <p class="sg-color-swatch__value">#ffffff</p>
+          </div>
+        </article>
+        <article class="sg-color-swatch">
+          <div class="sg-color-swatch__sample sg-color-swatch__sample--accent"></div>
+          <div class="sg-color-swatch__details">
+            <p class="sg-color-swatch__name">Accent</p>
+            <p class="sg-color-swatch__value">#3d80d8</p>
+          </div>
+        </article>
+        <article class="sg-color-swatch">
+          <div class="sg-color-swatch__sample sg-color-swatch__sample--accent-hover"></div>
+          <div class="sg-color-swatch__details">
+            <p class="sg-color-swatch__name">Accent hover</p>
+            <p class="sg-color-swatch__value">#e8532b</p>
+          </div>
+        </article>
+        <article class="sg-color-swatch">
+          <div class="sg-color-swatch__sample sg-color-swatch__sample--warm"></div>
+          <div class="sg-color-swatch__details">
+            <p class="sg-color-swatch__name">Warm surface</p>
+            <p class="sg-color-swatch__value"><span class="sg-color-swatch__value--light">#d3d3d3</span><span class="sg-color-swatch__value--dark">#272d37</span></p>
+          </div>
+        </article>
+        <article class="sg-color-swatch">
+          <div class="sg-color-swatch__sample sg-color-swatch__sample--border"></div>
+          <div class="sg-color-swatch__details">
+            <p class="sg-color-swatch__name">Subtle border</p>
+            <p class="sg-color-swatch__value"><span class="sg-color-swatch__value--light">#777777</span><span class="sg-color-swatch__value--dark">#888888</span></p>
+          </div>
+        </article>
+        <article class="sg-color-swatch">
+          <div class="sg-color-swatch__sample sg-color-swatch__sample--theme-outline"></div>
+          <div class="sg-color-swatch__details">
+            <p class="sg-color-swatch__name">Theme toggle outline</p>
+            <p class="sg-color-swatch__value">#101010</p>
+          </div>
+        </article>
+      </div>
+      
+    </section>
+
+    <section class="sg-styleguide-section" id="typography" aria-labelledby="typography-title">
+      <h2 class="h2" id="typography-title">Typography scale</h2>
+      <p class="sg-styleguide-introduction">Anton and Inter are loaded locally through <code>tokens.css</code>. Anton is used for display headings; Inter is used for body text.</p>
+      <div class="sg-type-scale">
+        <article class="sg-type-scale__item">
+          <p class="sg-type-scale__display">Display</p>
+          <p class="sg-type-scale__label">Display / Anton</p>
+          <p class="sg-type-scale__value">--font-size-display</p>
+        </article>
+        
+        <article class="sg-type-scale__item">
+          <p class="sg-type-scale__section">Section heading</p>
+          <p class="sg-type-scale__label">Section heading / Anton</p>
+          <p class="sg-type-scale__value">--font-size-section-heading</p>
+        </article>
+        <article class="sg-type-scale__item">
+          <p class="sg-type-scale__hero">Hero copy</p>
+          <p class="sg-type-scale__label">Hero / Inter</p>
+          <p class="sg-type-scale__value">--font-size-hero-copy</p>
+        </article>
+        <article class="sg-type-scale__item">
+          <p class="sg-type-scale__body-large">Large body copy provides a clear reading rhythm.</p>
+          <p class="sg-type-scale__label">Body large</p>
+          <p class="sg-type-scale__value">--font-size-body-large</p>
+        </article>
+        <article class="sg-type-scale__item">
+          <p class="sg-type-scale__body">Standard body copy is used for paragraphs and supporting content.</p>
+          <p class="sg-type-scale__label">Body</p>
+          <p class="sg-type-scale__value">--font-size-body</p>
+        </article>
+        <article class="sg-type-scale__item">
+          <p class="sg-type-scale__small">Small copy is used for links and compact supporting text.</p>
+          <p class="sg-type-scale__label">Small</p>
+          <p class="sg-type-scale__value">--font-size-small</p>
+        </article>
+        <article class="sg-type-scale__item">
+          <p class="sg-type-scale__caption">CAPTION AND EYEBROW TEXT</p>
+          <p class="sg-type-scale__label">Caption</p>
+          <p class="sg-type-scale__value">--text-xs</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="sg-styleguide-section" id="spacing" aria-labelledby="spacing-title">
+      <h2 class="h2" id="spacing-title">Spacing scale</h2>
+      <div class="sg-spacing-grid">
+        <article class="sg-spacing-item">
+          <div class="sg-spacing-item__visual sg-spacing-item__visual--xs"></div>
+          <div class="sg-spacing-item__details">
+            <p class="sg-spacing-item__name">XS</p>
+            <p class="sg-spacing-item__value">--space-xs / 0.25rem</p>
+          </div>
+        </article>
+        <article class="sg-spacing-item">
+          <div class="sg-spacing-item__visual sg-spacing-item__visual--sm"></div>
+          <div class="sg-spacing-item__details">
+            <p class="sg-spacing-item__name">SM</p>
+            <p class="sg-spacing-item__value">--space-sm / 0.5rem</p>
+          </div>
+        </article>
+        <article class="sg-spacing-item">
+          <div class="sg-spacing-item__visual sg-spacing-item__visual--lg"></div>
+          <div class="sg-spacing-item__details">
+            <p class="sg-spacing-item__name">LG</p>
+            <p class="sg-spacing-item__value">--space-lg / 1rem</p>
+          </div>
+        </article>
+        <article class="sg-spacing-item">
+          <div class="sg-spacing-item__visual sg-spacing-item__visual--xl"></div>
+          <div class="sg-spacing-item__details">
+            <p class="sg-spacing-item__name">XL</p>
+            <p class="sg-spacing-item__value">--space-xl / 1.5rem</p>
+          </div>
+        </article>
+        <article class="sg-spacing-item">
+          <div class="sg-spacing-item__visual sg-spacing-item__visual--2xl"></div>
+          <div class="sg-spacing-item__details">
+            <p class="sg-spacing-item__name">2XL</p>
+            <p class="sg-spacing-item__value">--space-2xl / 2rem</p>
+          </div>
+        </article>
+        <article class="sg-spacing-item">
+          <div class="sg-spacing-item__visual sg-spacing-item__visual--3xl"></div>
+          <div class="sg-spacing-item__details">
+            <p class="sg-spacing-item__name">3XL</p>
+            <p class="sg-spacing-item__value">--space-3xl / 3rem</p>
+          </div>
+        </article>
+        <article class="sg-spacing-item">
+          <div class="sg-spacing-item__visual sg-spacing-item__visual--4xl"></div>
+          <div class="sg-spacing-item__details">
+            <p class="sg-spacing-item__name">4XL</p>
+            <p class="sg-spacing-item__value">--space-4xl / 4rem</p>
+          </div>
+        </article>
+      </div>
+      <h3 class="h3 sg-h3-spacing ">Section layout</h3>
+      <article class="sg-styleguide-layout-preview">
+        <div class="sg-styleguide-layout-preview__visual">
+          <span>Minimum 100vh</span>
+        </div>
+        <div>
+          <p class="sg-styleguide-layout-preview__name">Full-height section</p>
+          <p class="sg-styleguide-layout-preview__value">--section-min-height / 100vh</p>
+        </div>
+      </article>
+      <h3 class="h3 sg-h3-spacing">Motion tokens</h3>
+      <dl class="sg-token-list">
+        <div class="sg-token-list__item"><dt>--duration-fast</dt><dd>150ms</dd></div>
+        <div class="sg-token-list__item"><dt>--duration-medium</dt><dd>300ms</dd></div>
+        <div class="sg-token-list__item"><dt>--ease-standard</dt><dd>ease-out</dd></div>
+      </dl>
+    </section>
+
+    <section class="sg-styleguide-section" id="components" aria-labelledby="components-title">
+      <h2 class="h2" id="components-title">Interactive components</h2>
+      <p class="sg-styleguide-introduction">Navigation and contact button examples use the project button styles. Form samples reuse the contact page controls; tab through the page to see live keyboard focus.</p>
+      <div class="sg-component-grid">
+       
+        <article class="sg-component-preview">
+          <h3 class="h3">Navigation Buttons</h3>
+          <div class="sg-component-preview__button-groups">
+            <section class="sg-component-preview__button-group" aria-labelledby="header-navigation-title">
+              <h4 class="sg-component-preview__button-title" id="header-navigation-title">Header and navigation link</h4>
+              
+              <div class="sg-component-preview__states">
+               
+                <div class="sg-component-preview__state">
+                  <p class="sg-component-preview__label">Default</p>
+                  <a class="site-header__link" href="#colors">More info</a>
+                </div>
+                
+                <div class="sg-component-preview__state">
+                  <p class="sg-component-preview__label">Focus</p>
+                  <a class="site-header__link site-header__link--focus-preview" href="#colors">More info</a>
+                </div>
+            
+                <div class="sg-component-preview__state">
+                  <p class="sg-component-preview__label">Hover</p>
+                  <a class="site-header__link sg-component-control--hover" href="#colors">More info</a>
+                </div>
+   
+                <div class="sg-component-preview__state">
+                  <p class="sg-component-preview__label">Contact</p>
+                  <a class="contact-section__button" href="#colors">Contact us</a>
+                </div>
+
+                 <div class="sg-component-preview__state">
+                  <p class="sg-component-preview__label">Disabled</p>
+                  <button class="contact-section__button contact-form__button contact-form__button--primary contact-form__submit" type="button" disabled>Send request</button>
+                </div>
+
+              </div>
+            
+              
+            </section>
+        
+          </div>
+        </article>
+
+        <article class="sg-component-preview">
+          <h3 class="h3" id="form-components-title">Form components</h3>
+          <form class="contact-form" aria-labelledby="form-components-title">
+            <p class="contact-form__instructions">Sample controls from the Mesa contact form.</p>
+            <div class="contact-form__fields">
+              <label class="contact-form__field" for="sample-table-type">
+                <span>Table type</span>
+                <select class="contact-form__control" id="sample-table-type" name="sample-table-type">
+                  <option value="" selected disabled>Select a table type</option>
+                  <option value="indoor">Indoor</option>
+                  <option value="outdoor">Outdoor</option>
+                  <option value="shared">Shared</option>
+                </select>
+              </label>
+
+              <label class="contact-form__field" for="sample-guest-count">
+                <span>Approximate number of guests</span>
+                <input class="contact-form__control" id="sample-guest-count" name="sample-guest-count" type="number" min="1" step="1" inputmode="numeric">
+              </label>
+
+              <fieldset class="contact-form__field-group">
+                <legend>Preferred date and time (optional)</legend>
+                <div class="contact-form__date-time">
+                  <label class="contact-form__field" for="sample-date">
+                    <span>Date</span>
+                    <input class="contact-form__control" id="sample-date" name="sample-date" type="date">
+                  </label>
+                  <label class="contact-form__field" for="sample-time">
+                    <span>Time</span>
+                    <input class="contact-form__control" id="sample-time" name="sample-time" type="time">
+                  </label>
+                </div>
+              </fieldset>
+
+              <label class="contact-form__privacy contact-form__field--full" for="sample-privacy">
+                <input class="contact-form__privacy-input" id="sample-privacy" name="sample-privacy" type="checkbox" required checked>
+                <span>I have read and agree to the privacy policy.</span>
+              </label>
+            </div>
+
+            <p class="contact-form__notice">Preview only: these sample controls do not submit a request.</p>
+            <div class="contact-form__actions">
+              <button class="contact-section__button contact-form__button contact-form__button--primary contact-form__submit" type="button">Send request</button>
+              <button class="contact-section__button contact-form__button contact-form__button--secondary" type="reset">Clear form</button>
+            </div>
+          </form>
+        </article>
+      </div>
+    </section>
+
+    <section class="sg-styleguide-section" id="cards" aria-labelledby="cards-title">
+      <h2 class="h2" id="cards-title">Cards</h2>
+      <div class="sg-card-grid">
+        <article class="sg-styleguide-card">
+          <p class="sg-styleguide-card__eyebrow">Community</p>
+          <h3 class="h3">Share a table</h3>
+          <p class="sg-styleguide-card__copy">A warm surface card with large radius and spacious padding.</p>
+        </article>
+      </div>
+      <h3 class="h3">Photo cards</h3>
+      <div class="sg-testimonial-grid">
+        <article class="testimonial-card">
+                    <img class="testimonial-card__image" src="img/1-800w.jpg" srcset="img/1-400w.jpg 400w, img/1-800w.jpg 800w, img/1-1400w.jpg 1400w" sizes="(max-width: 767px) calc(100vw - 2rem), 33vw" alt="Friends sharing a meal at a restaurant" loading="lazy">
+                    <div class="testimonial-card__content">
+                        <blockquote class="testimonial-card__quote"><p>Placeholder testimonial quote; replace with approved customer feedback.</p></blockquote>
+                        <p class="testimonial-card__attribution">Placeholder name</p>
+                    </div>
+                </article>
+        
+        
+          <article class="testimonial-card">
+                    <img class="testimonial-card__image" src="img/4-800w.jpg" srcset="img/4-400w.jpg 400w, img/4-800w.jpg 800w, img/4-1400w.jpg 1400w" sizes="(max-width: 767px) calc(100vw - 2rem), (max-width: 1023px) 50vw, 25vw" alt="People talking together outdoors" loading="lazy">
+                    <div class="testimonial-card__content">
+                        <blockquote class="testimonial-card__quote"><p>Placeholder testimonial quote; replace with approved customer feedback.</p></blockquote>
+                        <p class="testimonial-card__attribution">Placeholder name</p>
+                    </div>
+                </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="site-footer__brand" href="#top">Mesa — Meal Sharing</a>
+    <nav class="site-footer__navigation" aria-label="Footer navigation">
+      <section class="site-footer__group sg-site-footer__group">
+        <h2 class="site-footer__heading">Guide</h2>
+        <ul>
+          <li><a href="#colors">Colors</a></li>
+          <li><a href="#typography">Typography</a></li>
+          <li><a href="#spacing">Spacing</a></li>
+          <li><a href="#components">Components</a></li>
+          <li><a href="#cards">Cards</a></li>
+        </ul>
+      </section>
+      <section class="site-footer__group sg-site-footer__group">
+        <h2 class="site-footer__heading">Project</h2>
+        <ul>
+          <li><a href="webentrega-1.html">Meal Sharing page</a></li>
+        </ul>
+      </section>
+    </nav>
+    <p class="site-footer__legal sg-site-footer__legal">© 2026 Mesa — Meal Sharing. Course project.</p>
+  </footer>
+</body>
+</html>

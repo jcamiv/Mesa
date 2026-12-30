@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Mesa to plan a shared table.">
+  <title>Mesa - Contact Us</title>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/contact-us.css">
+  <script src="js/theme-toggle.js"></script>
+  <script src="js/contact-us.js" defer></script>
+</head>
+<body class="contact-page">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="header">
+    <a class="site-stamp" href="webentrega-1.html">Mesa — Meal Sharing</a>
+    <nav class="header__nav" aria-label="Main navigation">
+      <ul>
+        <li><a class="site-header__link" href="#contact-form">Contact</a></li>
+        <li><a class="site-header__link" href="#privacy-notice">Privacy</a></li>
+        <li>
+          <button class="theme-toggle" type="button" role="switch" aria-checked="false" aria-label="Switch between light and dark themes">
+            <span class="theme-toggle__option"><span aria-hidden="true">☼</span> Light</span>
+            <span class="theme-toggle__indicator" aria-hidden="true"></span>
+            <span class="theme-toggle__option"><span aria-hidden="true">☾</span> Dark</span>
+          </button>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="contact-page__main" id="main-content">
+    <section class="section-title contact-page__introduction" id="top" aria-labelledby="contact-title">
+      <p class="section-eyebrow">Get in touch</p>
+      <h1 class="h1" id="contact-title">Plan a table</h1>
+      <p class="contact-page__description">Tell us a little about your group and when you would like to share a meal.</p>
+    </section>
+
+   
+
+    <form class="contact-form contact-form--medium" id="contact-form" method="post">
+      <section class="contact-form__error-summary" id="contact-form-error-summary" aria-labelledby="contact-form-error-summary-title" aria-live="assertive" hidden>
+        <p class="contact-form__error-summary-title" id="contact-form-error-summary-title">Please correct the following fields:</p>
+        <ul>
+          <li data-summary-for="full-name" hidden><a href="#full-name">Full name</a></li>
+          <li data-summary-for="email" hidden><a href="#email">Email</a></li>
+          <li data-summary-for="budget" hidden><a href="#budget">Budget</a></li>
+          <li data-summary-for="table-type" hidden><a href="#table-type">Table type</a></li>
+          <li data-summary-for="approximate-plates" hidden><a href="#approximate-plates">Approximate number of guests</a></li>
+          <li data-summary-for="privacy-policy" hidden><a href="#privacy-policy">Privacy policy consent</a></li>
+        </ul>
+      </section>
+
+      <p class="contact-form__instructions">Fields marked required must be completed. Preferred date and time are optional.</p>
+
+      <div class="contact-form__fields">
+        <label class="contact-form__field" for="full-name">
+          <span>Full name <span aria-hidden="true">*</span></span>
+          <input class="contact-form__control" id="full-name" name="full-name" type="text" autocomplete="name" maxlength="80" aria-describedby="full-name-error" aria-errormessage="full-name-error" required>
+          <span class="contact-form__error" id="full-name-error">Name can contain up to 80 characters.</span>
+        </label>
+
+        <label class="contact-form__field" for="email">
+          <span>Email <span aria-hidden="true">*</span></span>
+          <input class="contact-form__control" id="email" name="email" type="email" autocomplete="email" aria-describedby="email-error" aria-errormessage="email-error" required>
+          <span class="contact-form__error" id="email-error">Enter an email with @, for example name@domain.com.</span>
+        </label>
+
+        <label class="contact-form__field" for="phone">
+          <span>Phone number <span class="contact-form__optional">(optional)</span></span>
+          <input class="contact-form__control" id="phone" name="phone" type="tel" autocomplete="tel">
+        </label>
+
+        <label class="contact-form__field" for="budget">
+          <span>Budget <span class="contact-form__optional">(optional)</span></span>
+          <input class="contact-form__control" id="budget" name="budget" type="number" min="0" step="50" inputmode="numeric" aria-describedby="budget-help budget-error" aria-errormessage="budget-error">
+          <span class="contact-form__help" id="budget-help">Approximate amount in euros.</span>
+          <span class="contact-form__error" id="budget-error">Budget must be 0 or more and use €50 increments.</span>
+        </label>
+
+        <label class="contact-form__field" for="table-type">
+          <span>Table type <span aria-hidden="true">*</span></span>
+          <select class="contact-form__control" id="table-type" name="table-type" aria-describedby="table-type-error" aria-errormessage="table-type-error" required>
+            <option value="" selected disabled>Select a table type</option>
+            <option value="indoor">Indoor</option>
+            <option value="outdoor">Outdoor</option>
+            <option value="shared">Shared</option>
+          </select>
+          <span class="contact-form__error" id="table-type-error">Select a table type.</span>
+        </label>
+
+        <label class="contact-form__field" for="approximate-plates">
+          <span>Approximate number of guests <span aria-hidden="true">*</span></span>
+          <input class="contact-form__control" id="approximate-plates" name="approximate-plates" type="number" min="1" step="1" inputmode="numeric" aria-describedby="guest-count-error" aria-errormessage="guest-count-error" required>
+          <span class="contact-form__error" id="guest-count-error">Enter a whole number greater than zero.</span>
+        </label>
+
+        <fieldset class="contact-form__field-group">
+          <legend>Preferred date and time (optional)</legend>
+          <div class="contact-form__date-time">
+            <label class="contact-form__field" for="preferred-date">
+              <span>Date</span>
+              <input class="contact-form__control" id="preferred-date" name="preferred-date" type="date">
+            </label>
+            <label class="contact-form__field" for="preferred-time">
+              <span>Time</span>
+              <input class="contact-form__control" id="preferred-time" name="preferred-time" type="time">
+            </label>
+          </div>
+        </fieldset>
+
+        <label class="contact-form__field contact-form__field--full" for="comments">
+          <span>Comments</span>
+          <textarea class="contact-form__control contact-form__comments" id="comments" name="comments"></textarea>
+        </label>
+
+        <label class="contact-form__privacy contact-form__field--full" for="privacy-policy">
+          <input class="contact-form__privacy-input" id="privacy-policy" name="privacy-policy" type="checkbox" value="agreed" aria-describedby="privacy-policy-error" aria-errormessage="privacy-policy-error" required>
+          <span>
+            I have read and agree to the <a href="#privacy-notice">privacy policy</a>.
+            <span class="contact-form__error" id="privacy-policy-error">Please agree to the privacy policy.</span>
+          </span>
+        </label>
+      </div>
+
+      <p class="contact-form__notice">Prototype only: form submissions are not delivered until a submission handler is configured.</p>
+
+      <div class="contact-form__actions">
+        <button class="contact-section__button contact-form__button contact-form__button--primary contact-form__submit" type="submit">
+          <span class="contact-form__submit-label contact-form__submit-label--idle">Send request</span>
+          <span class="contact-form__submit-label contact-form__submit-label--sending">Sending…</span>
+          <span class="contact-form__submit-label contact-form__submit-label--sent">Sent</span>
+        </button>
+        <button class="contact-section__button contact-form__button contact-form__button--secondary" type="reset">Clear form</button>
+
+      </div>
+      <div class="contact-form__feedback" role="status" aria-live="polite" aria-atomic="true" hidden>
+        <p class="contact-form__feedback-message contact-form__feedback-message--success" tabindex="-1" hidden>Get your table ready! Your request has been sent!</p>
+        <p class="contact-form__feedback-message contact-form__feedback-message--error" tabindex="-1" hidden>We were unable to send your message. Please try again.</p>
+        <button class="contact-section__button contact-form__button contact-form__button--secondary contact-form__retry" type="submit" form="contact-form" hidden>Retry</button>
+      </div>
+    
+    </form>
+
+    <section class="contact-page__privacy" id="privacy-notice" aria-labelledby="privacy-title">
+      <h2 class="h2" id="privacy-title">Privacy policy</h2>
+      <p>Privacy policy text is provisional. Add Mesa's approved privacy notice before collecting real personal data.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="site-stamp" href="#top">Mesa — Meal Sharing</a>
+    <nav class="site-footer__navigation" aria-label="Footer navigation">
+      <section class="site-footer__group">
+        <h2 class="site-footer__heading">Contact</h2>
+        <ul>
+          <li><a class="site-footer__link" href="#contact-form">Contact form</a></li>
+        </ul>
+      </section>
+      <section class="site-footer__group">
+        <h2 class="site-footer__heading">Information</h2>
+        <ul>
+          <li><a class="site-footer__link" href="#privacy-notice">Privacy policy</a></li>
+        </ul>
+      </section>
+    </nav>
+    <p class="site-footer__legal"><small>© 2026 Mesa — Meal Sharing. Contact form and privacy notice are provisional.</small></p>
+  </footer>
+</body>
+</html>
